@@ -12,7 +12,7 @@ const animeData = [
     title: "One Piece"
   },
   {
-    badgeTop: "Ep-180",
+    badgeTop: "Ep-179",
     hasStar: true,
     completed: false,
     category: "Anime",
