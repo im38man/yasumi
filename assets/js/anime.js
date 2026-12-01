@@ -72,7 +72,7 @@ const animeData = [
     title: "Koori no Jouheki"
   },
   {
-    badgeTop: "S3. Ep-09",
+    badgeTop: "S3. Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -96,7 +96,7 @@ const animeData = [
     title: "Tensei shitara Ken deshita"
   },
   {
-    badgeTop: "Ep-07",
+    badgeTop: "Ep-08",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -144,7 +144,7 @@ const animeData = [
     title: "Sekai Saikyou no Majo, Hajimemashita"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -168,7 +168,7 @@ const animeData = [
     title: "Psyren"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -180,7 +180,7 @@ const animeData = [
     title: "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu."
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -204,7 +204,7 @@ const animeData = [
     title: "Mahou Shoujo Ikusei Keikaku"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -216,7 +216,7 @@ const animeData = [
     title: "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru"
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -276,7 +276,7 @@ const animeData = [
     title: "Tank Chair"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -288,7 +288,7 @@ const animeData = [
     title: "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -300,7 +300,7 @@ const animeData = [
     title: "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
   },
   {
-    badgeTop: "S2.Ep-08",
+    badgeTop: "S2.Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -324,7 +324,7 @@ const animeData = [
     title: "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -348,7 +348,7 @@ const animeData = [
     bio: "Cerita ini berfokus pada Rentaro Aijo, seorang pemuda yang telah menyatakan cinta dan ditolak sebanyak 100 kali selama masa sekolah menengahnya."
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
