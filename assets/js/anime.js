@@ -144,7 +144,7 @@ const animeData = [
     title: "Sekai Saikyou no Majo, Hajimemashita"
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -156,7 +156,7 @@ const animeData = [
     title: "Tensei Goblin dakedo Shitsumon Aru?"
   },
   {
-    badgeTop: "Ep-06",
+    badgeTop: "Ep-07",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -168,7 +168,7 @@ const animeData = [
     title: "Psyren"
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -180,7 +180,7 @@ const animeData = [
     title: "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu."
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -204,8 +204,8 @@ const animeData = [
     title: "Mahou Shoujo Ikusei Keikaku"
   },
   {
-    badgeTop: "Ep-09",
-    hasStar: true,
+    badgeTop: "Ep-10",
+    hasStar: false,
     completed: false,
     category: "Anime",
     tags: ["Fantasy", "Magic", "Adventure", "Harem"],
@@ -348,8 +348,8 @@ const animeData = [
     bio: "Cerita ini berfokus pada Rentaro Aijo, seorang pemuda yang telah menyatakan cinta dan ditolak sebanyak 100 kali selama masa sekolah menengahnya."
   },
   {
-    badgeTop: "Ep-09",
-    hasStar: true,
+    badgeTop: "Ep-10",
+    hasStar: false,
     completed: false,
     category: "Anime",
     tags: ["Fantasy", "Action", "Drama", "Military"],
