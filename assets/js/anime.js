@@ -72,7 +72,7 @@ const animeData = [
     title: "Koori no Jouheki"
   },
   {
-    badgeTop: "S3. Ep-11",
+    badgeTop: "S3. Ep-12",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -96,7 +96,7 @@ const animeData = [
     title: "Tensei shitara Ken deshita"
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -216,9 +216,9 @@ const animeData = [
     title: "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Fantasy", "VRMMO", "Shonen"],
     bio: "Kisah Grid, seorang pemain game VR 'Satisfy' yang terlilit utang dan sial, hingga hidupnya berubah total setelah mendapatkan kelas pewaris legenda Blacksmith (Pandai Besi).",
@@ -228,9 +228,9 @@ const animeData = [
     title: "Tempal: Item no Chikara"
   },
   {
-    badgeTop: "S2. Ep-12",
+    badgeTop: "S2.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Isekai", "Fantasy", "Action"],
     bio: "Seorang pemain game veteran yang bereinkarnasi ke dalam tubuh avatar game MMORPG miliknya sebagai penguasa kegelapan yang ditakuti dunia.",
@@ -276,7 +276,7 @@ const animeData = [
     title: "Tank Chair"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -288,7 +288,7 @@ const animeData = [
     title: "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -300,7 +300,7 @@ const animeData = [
     title: "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
   },
   {
-    badgeTop: "S2.Ep-10",
+    badgeTop: "S2.Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -324,7 +324,7 @@ const animeData = [
     title: "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -1455,6 +1455,8 @@ const animeData = [
   }
 ];
 ;
+
+
 
 
 
