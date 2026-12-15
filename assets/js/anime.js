@@ -72,9 +72,9 @@ const animeData = [
     title: "Koori no Jouheki"
   },
   {
-    badgeTop: "S3. Ep-12",
+    badgeTop: "S3.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Isekai", "Fantasy", "Reincarnation"],
     bio: "Seorang pekerja kantoran biasa yang bereinkarnasi ke dunia lain sebagai Ars Louvent, seorang bangsawan rendahan yang lahir dengan kemampuan 'Keluarga Penilai' untuk melihat status dan potensi orang lain.",
@@ -180,7 +180,7 @@ const animeData = [
     title: "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu."
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -204,7 +204,7 @@ const animeData = [
     title: "Mahou Shoujo Ikusei Keikaku"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: false,
     completed: false,
     category: "Anime",
@@ -348,7 +348,7 @@ const animeData = [
     bio: "Cerita ini berfokus pada Rentaro Aijo, seorang pemuda yang telah menyatakan cinta dan ditolak sebanyak 100 kali selama masa sekolah menengahnya."
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: false,
     completed: false,
     category: "Anime",
@@ -1455,6 +1455,8 @@ const animeData = [
   }
 ];
 ;
+
+
 
 
 
