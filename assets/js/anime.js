@@ -84,9 +84,9 @@ const animeData = [
     title: "Tensei Kizoku, Kantei Skill de Nariagaru"
   },
   {
-    badgeTop: "S2. Ep-11",
+    badgeTop: "S2.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Isekai", "Fantasy", "Action", "Adventure"],
     bio: "Kisah pedang sakti yang bereinkarnasi bersama gadis budak bernama Fran untuk bertualang dan mencapai tingkat tertinggi.",
@@ -132,7 +132,7 @@ const animeData = [
     title: "Tougen Anki: Nikko Kegon no Taki-hen"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -1455,6 +1455,8 @@ const animeData = [
   }
 ];
 ;
+
+
 
 
 
