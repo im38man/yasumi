@@ -24,7 +24,7 @@ const animeData = [
     title: "Black Clover"
   },
   {
-    badgeTop: "S4. Ep-11",
+    badgeTop: "S4. Ep-12",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -36,9 +36,9 @@ const animeData = [
     title: "Tokyo Revengers"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Psychological", "Seinen", "Trading", "Comedy"],
     bio: "Mahasiswi yang terjun ke dunia trading valuta asing (FX) berisiko tinggi demi mengembalikan uang 20 juta yen yang hilang akibat ibunya.",
@@ -48,7 +48,7 @@ const animeData = [
     title: "FX Senshi Kurumi-chan"
   },
   {
-    badgeTop: "Ep-24",
+    badgeTop: "Ep-25",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -60,7 +60,7 @@ const animeData = [
     title: "Tsuihou sareta Tensei Juukishi wa Game Chishinki de Musou suru"
   },
   {
-    badgeTop: "S2. EP-11",
+    badgeTop: "S2. EP-12",
     hasStar: true,
     completed: false,
     category: "Anime",
