@@ -12,7 +12,7 @@ const animeData = [
     title: "One Piece"
   },
   {
-    badgeTop: "Ep-181",
+    badgeTop: "Ep-182",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -108,7 +108,7 @@ const animeData = [
     title: "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
   },
   {
-    badgeTop: "Ep-07",
+    badgeTop: "Ep-10",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -312,9 +312,9 @@ const animeData = [
     title: "Ao Ashi"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Action", "Magic", "Adventure"],
     bio: "Kisah tentang seseorang yang menggunakan kekuatan sihir berbasis sistem utang dan pembayaran cicilan (Revo Barai) untuk membalikkan keadaan dalam pertempuran melawan musuh-musuh yang kuat.",
@@ -360,7 +360,7 @@ const animeData = [
     title: "Suikoden: The Anime"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -372,9 +372,9 @@ const animeData = [
     title: "#Zombie Sagashitemasu"
   },
   {
-    badgeTop: "Ep-12",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Romance", "Reincarnation"],
     bio: "Bereinkarnasi kembali ke dunia lain dengan kekuatan suci yang luar biasa kuat, seorang gadis memutuskan untuk menyembunyikan identitas aslinya sebagai Saintess dan menjalani kehidupan yang tenang dan damai.",
@@ -384,9 +384,9 @@ const animeData = [
     title: "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Military", "Drama", "Action"],
     bio: "Setelah berhasil membantu mengalahkan Raja Iblis, Romelia malah diputus secara sepihak oleh tunangannya sang pangeran dan dikirim pulang dengan hina. Sadar bahwa sisa-sisa pasukan iblis masih mengancam dunia, ia mulai membangun kekuatan militernya sendiri demi menyelamatkan kerajaan.",
@@ -396,9 +396,9 @@ const animeData = [
     title: "Romelia Senki"
   },
   {
-    badgeTop: "Ep-12",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Isekai", "Fantasy", "Comedy", "Harem"],
     bio: "Seorang peminat game bereinkarnasi ke dalam game bishoujo favoritnya, tetapi bukan sebagai protagonis utama melainkan sebagai Kousuke Takioto, karakter figuran sahabat sang tokoh utama.",
