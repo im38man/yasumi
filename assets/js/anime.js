@@ -96,7 +96,7 @@ const animeData = [
     title: "Tensei shitara Ken deshita"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "Ep-11",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -264,9 +264,9 @@ const animeData = [
     title: "Kanata Kara"
   },
   {
-    badgeTop: "Ep-01",
-    hasStar: false,
-    completed: false,
+    badgeTop: "S1.End",
+    hasStar: true,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Sci-Fi", "Drama"],
     bio: "Nagi, seorang mantan tentara bayaran terkuat yang kehilangan kedua kaki dan tangan kanannya akibat kecelakaan tragis, harus menjalani kehidupan sehari-hari menggunakan kursi roda khusus berteknologi tinggi berbentuk tank. Bersama adik perempuannya, ia bertarung menembus dunia bawah tanah demi membalas dendam.",
@@ -276,9 +276,9 @@ const animeData = [
     title: "Tank Chair"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Romance", "Comedy"],
     bio: "Meskipun memiliki kepribadian yang sangat penakut, seorang putri bangsawan tanpa sengaja terjebak dalam taruhan besar dengan tunangannya yang merupakan seorang politikus dan bangsawan jenius yang cerdik dan ambisius.",
@@ -300,9 +300,9 @@ const animeData = [
     title: "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai"
   },
   {
-    badgeTop: "S2.Ep-11",
+    badgeTop: "S2.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Sports", "Soccer", "Drama"],
     bio: "Ashito Aoi adalah seorang anak laki-laki dari daerah pedesaan yang memiliki bakat sepak bola mentah namun tersembunyi. Setelah kekalahan di turnamen SMP yang memupus harapannya, ia menarik perhatian Tatsuya Fukuda, seorang pelatih tim muda klub J-League Tokyo Esperion, yang melihat potensi besar dalam diri Ashito dan mengajaknya untuk merantau ke Tokyo demi mengubah takdir hidupnya melalui sepak bola.",
@@ -324,9 +324,9 @@ const animeData = [
     title: "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Sci-Fi", "Mecha"],
     bio: "Sebuah unit pasukan khusus elit yang mengoperasikan teknologi tempur canggih untuk menghadapi ancaman misterius yang mengincar keselamatan umat manusia.",
@@ -1455,6 +1455,9 @@ const animeData = [
   }
 ];
 ;
+
+
+
 
 
 
