@@ -144,9 +144,9 @@ const animeData = [
     title: "Sekai Saikyou no Majo, Hajimemashita"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Adventure", "Fantasy", "Comedy", "Isekai", "Reincarnation"],
     bio: "Akira Yagami, seorang pekerja kantoran, tewas setelah menyelamatkan seorang anak dari kecelakaan truk. Ia kemudian terbangun dan berinkarnasi ke dunia lain—sebagai seekor goblin kecil. Meskipun goblin biasanya hanya memiliki rentang hidup selama tujuh hari, kekuatan baru yang ia miliki memungkinkan umurnya menjadi jauh lebih panjang, membawanya meniti jalan untuk menjadi goblin terkuat yang pernah ada!",
@@ -156,7 +156,7 @@ const animeData = [
     title: "Tensei Goblin dakedo Shitsumon Aru?"
   },
   {
-    badgeTop: "Ep-08",
+    badgeTop: "Ep-09",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -168,9 +168,9 @@ const animeData = [
     title: "Psyren"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Romance", "Comedy", "Josei"],
     bio: "Rose, seorang penyihir yang tinggal di tepi danau, harus menghadapi kenyataan pahit ketika Harij—kesatria yang selama ini diam-diam ia cintai—meminta bantuannya untuk membuatkan ramuan cinta demi wanita lain. Meski patah hati, Rose tidak kuasa menolak dan memanfaatkan kesempatan ini untuk menghabiskan lebih banyak waktu bersama sang kesatria selama persiapan ramuan berlangsung.",
