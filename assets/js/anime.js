@@ -132,9 +132,9 @@ const animeData = [
     title: "Tougen Anki: Nikko Kegon no Taki-hen"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Adventure", "Comedy", "Fantasy", "Magic"],
     bio: "Dibuang oleh keluarga bangsawannya karena dianggap memiliki skill yang tidak berguna dan lemah, Rona tiba-tiba mendengar suara misterius yang memberikannya akses ke 'situs panduan' (internet) dunia tersebut. Berbekal pengetahuan cheat level SSS ini, ia dapat memproduksi item langka dan melewati berbagai quest sulit dengan mudah, perlahan-lahan bertransformasi menjadi penyihir terkuat di dunia demi menikmati hidup dengan bebas.",
@@ -180,7 +180,7 @@ const animeData = [
     title: "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu."
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "Ep-12",
     hasStar: true,
     completed: false,
     category: "Anime",
@@ -204,9 +204,9 @@ const animeData = [
     title: "Mahou Shoujo Ikusei Keikaku"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: false,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Fantasy", "Magic", "Adventure", "Harem"],
     bio: "Setelah dibuang dari kelompoknya, seorang penyihir sihir buff/enchantment memulai kehidupan barunya dengan kekuatan unik yang memungkinkannya memberikan 'Poin Penguatan' ke berbagai objek, senjata, dan hal lainnya—serta membatalkan efeknya sesuka hati.",
@@ -348,7 +348,7 @@ const animeData = [
     bio: "Cerita ini berfokus pada Rentaro Aijo, seorang pemuda yang telah menyatakan cinta dan ditolak sebanyak 100 kali selama masa sekolah menengahnya."
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "Ep-12",
     hasStar: false,
     completed: false,
     category: "Anime",
