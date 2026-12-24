@@ -48,9 +48,9 @@ const animeData = [
     title: "FX Senshi Kurumi-chan"
   },
   {
-    badgeTop: "Ep-25",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Isekai", "Knight", "Game System"],
     bio: "Ksatria berat buangan yang memanfaatkan pengetahuan sistem game untuk mendobrak batasan dunia.",
@@ -60,9 +60,9 @@ const animeData = [
     title: "Tsuihou sareta Tensei Juukishi wa Game Chishinki de Musou suru"
   },
   {
-    badgeTop: "S2. EP-12",
+    badgeTop: "S2.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Romance", "School", "Drama"],
     bio: "Kisah dinding es emosional antar karakter muda yang perlahan mencair melalui jalinan kasih sayang.",
@@ -1455,6 +1455,8 @@ const animeData = [
   }
 ];
 ;
+
+
 
 
 
