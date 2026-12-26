@@ -24,9 +24,9 @@ const animeData = [
     title: "Black Clover"
   },
   {
-    badgeTop: "S4. Ep-12",
+    badgeTop: "S4.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Drama", "Supernatural", "Time Travel"],
     bio: "Takemichi Hanagaki melakukan perjalanan waktu ke masa lalu untuk menyelamatkan kekasih masa SMP-nya dari geng Tokyo Manji.",
@@ -108,9 +108,9 @@ const animeData = [
     title: "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku"
   },
   {
-    badgeTop: "Ep-10",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Sci-Fi", "Super Power", "Seinen"],
     bio: "Di balik permukaan Kota Akademi yang damai dan dikenal sebagai pusat pengembangan kekuatan esper, tersembunyi sisi gelap yang penuh darah dan rahasia kelam. 'ITEM' adalah kelompok elit beranggotakan empat gadis dengan kemampuan mematikan—Shizuri Mugino, Frenda Seivelun, Saiai Kinuhata, dan Rikou Takitsubo—yang menjalankan berbagai misi rahasia kelas atas. Ketika seorang gadis kelima memasuki lingkaran mereka, kelompok ini harus semakin dalam menyelami intrik brutal, kekerasan, serta korupsi moral yang mengancam eksistensi mereka di dunia bawah tanah.",
@@ -1455,6 +1455,8 @@ const animeData = [
   }
 ];
 ;
+
+
 
 
 
