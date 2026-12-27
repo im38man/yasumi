@@ -12,9 +12,9 @@ const animeData = [
     title: "One Piece"
   },
   {
-    badgeTop: "Ep-182",
+    badgeTop: "Ep-183",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Fantasy", "Shounen", "Magic"],
     bio: "Di dunia di mana sihir adalah segalanya, Asta lahir tanpa kekuatan sihir sedikit pun. Namun, berkat tekad yang kuat dan pedang anti-sihir misterius yang didapatnya, ia berjuang bersama rivalnya, Yuno, untuk menggapai impian tertinggi menjadi seorang Raja Penyihir.",
@@ -96,9 +96,9 @@ const animeData = [
     title: "Tensei shitara Ken deshita"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Adventure", "Fantasy", "Isekai"],
     bio: "Makoto Takatsuki dan teman-teman sekelasnya dipanggil ke dunia fantasi oleh sang dewi untuk menyelamatkan dunia dari ancaman raja iblis. Sementara teman-temannya diberkahi dengan kemampuan curang yang kuat, Makoto hanya mendapatkan sihir dasar air yang lemah dan gelar 'Orang Tanpa Pengikut/Kepercayaan' dari dewi lokal bernama Noah. Ditinggal sendirian di labirin berbahaya, Makoto harus memanfaatkan kecerdikan, keterampilan bertahan hidup, serta kekuatan dewi minornya untuk bangkit menjadi yang terkuat.",
@@ -288,9 +288,9 @@ const animeData = [
     title: "Yowaki Max Reijou nanoni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta"
   },
   {
-    badgeTop: "Ep-12",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Sci-Fi", "Action", "Adventure", "Harem"],
     bio: "Seorang pria yang bereinkarnasi ke dalam dunia video game sci-fi bersama perlengkapan terkuat dan sebuah pesawat ruang angkasa canggih, memilih untuk menjalani hidup bebas sebagai seorang tentara bayaran demi mewujudkan impiannya memiliki rumah sendiri di luar angkasa.",
@@ -360,9 +360,9 @@ const animeData = [
     title: "Suikoden: The Anime"
   },
   {
-    badgeTop: "Ep-11",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Comedy", "Post-Apocalyptic", "Survival", "Adventure"],
     bio: "Tiga belas tahun setelah wabah misterius memusnahkan sebagian besar umat manusia dan mengubah mereka menjadi zombie, Aki—seorang gadis dari generasi baru yang tidak tahu apa-apa tentang dunia lama—memulai petualangan luar biasa bersama teman-temannya di luar desa demi mencari sang ayah yang hilang.",
@@ -1455,6 +1455,14 @@ const animeData = [
   }
 ];
 ;
+
+
+
+
+
+
+
+
 
 
 
