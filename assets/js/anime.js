@@ -156,9 +156,9 @@ const animeData = [
     title: "Tensei Goblin dakedo Shitsumon Aru?"
   },
   {
-    badgeTop: "Ep-09",
+    badgeTop: "S1.End",
     hasStar: true,
-    completed: false,
+    completed: true,
     category: "Anime",
     tags: ["Action", "Adventure", "Sci-Fi", "Super Power", "Psychological", "Supernatural"],
     bio: "Suatu hari, seorang siswa SMA bernama Ageha Yoshina menemukan kartu telepon merah misterius di sebuah bilik telepon umum. Ketika teman masa kecilnya menghilang tanpa jejak setelah memegang kartu yang sama, ia terseret ke dalam permainan bertahan hidup mematikan yang dijalankan oleh organisasi rahasia bernama Psyren.",
