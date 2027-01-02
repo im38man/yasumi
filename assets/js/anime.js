@@ -12,6 +12,78 @@ const animeData = [
     title: "One Piece"
   },
   {
+	badgeTop: "Ep-01",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Action", "Horror", "Supernatural", "Sci-Fi", "Ecchi", "Survival"],
+	bio: "Takemura Yusuke, seorang pegawai kantoran biasa, terbangun di tengah kiamat zombie yang melanda seluruh dunia. Namun, ia menyadari suatu keanehan yang luar biasa: untuk alasan yang tidak diketahui, para zombie sama sekali tidak menyerang atau mengabaikannya. Menjadi satu-satunya manusia yang kebal dari kejaran monster pemakan daging tersebut, ia memulai kehidupan barunya menjelajahi dunia runtuh demi bertahan hidup dan menolong orang lain.",
+	imdbUrl: "https://www.imdb.com/title/tt47597385/",
+	image: "images/Zombie no Afureta Sekai de Ore dake ga Osowarenai.jpg",
+	malUrl: "https://myanimelist.net/anime/57990/Zombie_no_Afureta_Sekai_de_Ore_dake_ga_Osowarenai",
+	title: "Zombie no Afureta Sekai de Ore dake ga Osowarenai"
+  },
+  {
+	badgeTop: "Ep-01",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Fantasy", "Romance", "Isekai", "Reincarnation", "Comedy", "Otome Game"],
+	bio: "Seorang wanita bereinkarnasi ke dunia game otome sebagai Charlotte, karakter penjahat berbadan gemuk (akujo) yang ditakdirkan memiliki akhir yang tragis. Bertekad untuk mengubah nasib buruknya melalui diet dan kerja keras, tindakannya yang tidak terduga justru menarik perhatian pangeran tampan yang seharusnya menjadi bos terakhir (last boss) yang menyeramkan, yang kini malah menjadi sangat posesif dan terobsesi padanya.",
+	imdbUrl: "https://www.imdb.com/title/tt48281893/",
+	image: "images/Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu.jpg",
+	malUrl: "https://myanimelist.net/anime/63476/Odebu_Akujo_ni_Tensei_shitara_Nazeka_Last_Boss_Oujisama_ni_Shuuchaku_sareteimasu",
+	title: "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu"
+  },
+  {
+	badgeTop: "Ep-01",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Action", "Comedy", "Fantasy", "Adventure", "Demon King"],
+	bio: "Murabito, seorang pemuda pengelola toko perkakas di sebuah desa terpencil yang damai, dikejutkan oleh kedatangan gadis misterius yang ternyata adalah Raja Iblis yang kehilangan kekuatannya. Alih-alih bertarung, kisah tak biasa dimulai saat toko perkakas kecil miliknya berubah menjadi tempat perlindungan dan pusat petualangan penuh tawa, rahasia, serta kehangatan.",
+	imdbUrl: "https://www.imdb.com/title/tt43691488/",
+	image: "images/Sudachi no Maoujou.jpg",
+	malUrl: "https://myanimelist.net/anime/64467/Sudachi_no_Maoujou",
+	title: "Sudachi no Maoujou"
+  },
+  {
+	badgeTop: "Ep-01",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Action", "Adventure", "Fantasy", "Isekai", "Magic", "Reincarnation"],
+	bio: "Seorang pria yang bereinkarnasi menjadi seorang Elf memutuskan untuk mendedikasikan waktu hidupnya yang sangat panjang untuk menguasai berbagai macam sihir hingga ke puncaknya. Memulai petualangan tanpa batas melintasi dunia, ia perlahan mengukir sejarah dan menjadi legenda hidup yang tak tertandingi berkat pengetahuan serta kekuatan sihirnya yang luar biasa.",
+	imdbUrl: "https://www.imdb.com/title/tt48276204/",
+	image: "images/Majutsu wo Kiwamete Tabi ni Deta Tensei Elf Moteamashita Jumyou de Ikeru Densetsu to Naru.jpg",
+	malUrl: "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+	title: "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru"
+  },
+  {
+	badgeTop: "Ep-02",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Action", "Fantasy", "Supernatural", "Romance", "Game"],
+	bio: "Mera, seorang Shinigami yang membawa takdir kematian, menjalin hubungan tak biasa dengan seorang pemuda manusia di tengah pertempuran dunia supernatural yang berbahaya. Diadaptasi dari jagat waralaba populer Monster Strike, kisah ini mengeksplorasi takdir, ikatan emosional, serta perjuangan melawan maut demi melindungi orang yang dicintai.",
+	imdbUrl: "https://www.imdb.com/title/000000000/",
+	image: "images/Monster Strike Mera Death Shinigami to Boku no Ijou na Koi.jpeg",
+	malUrl: "https://myanimelist.net/anime/65078/Monster_Strike__Mera%C3%97Death_-_Shinigami_to_Boku_no_Ijou_na_Koi",
+	title: "Monster Strike: Mera×Death - Shinigami to Boku no Ijou na Koi"
+  },
+  {
+	badgeTop: "Ep-07",
+	hasStar: true,
+	completed: false,
+	category: "Anime",
+	tags: ["Action", "Fantasy", "Seinen", "Supernatural", "Reincarnation", "Drama", "Sci-Fi"],
+	bio: "Fuuta Okeya adalah siswa SMP biasa yang bisa melihat hantu. Kehidupannya berubah total setelah kedatangan Kouko Ishigami, murid pindahan yang membawa senjata spiritual bernama Spirit Circle. Fuuta dipaksa mengingat dan menjalani tujuh kehidupan masa lalunya—dari era kuno, ksatria, hingga masa depan—untuk mengakhiri rantai dendam berdarah dan takdir tragis yang mengikat mereka selama ratusan generasi.",
+	imdbUrl: "https://www.imdb.com/title/tt50591156/",
+	image: "images/Spirit Circle.jpg",
+	malUrl: "https://myanimelist.net/anime/65323/Spirit_Circle",
+	title: "Spirit Circle"
+  },
+  {
     badgeTop: "Ep-183",
     hasStar: true,
     completed: true,
@@ -1455,7 +1527,6 @@ const animeData = [
   }
 ];
 ;
-
 
 
 

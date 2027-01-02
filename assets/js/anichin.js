@@ -12,7 +12,7 @@ const anichinData = [
     title: "Jade Dynasty" 
   },
   { 
-    badgeTop: "S4.Ep-256", 
+    badgeTop: "S4.Ep-257", 
     hasStar: true, 
     completed: false,
     category: "Anichin",
@@ -24,7 +24,7 @@ const anichinData = [
     title: "Swallowed Star" 
   },
   { 
-    badgeTop: "Ep-173", 
+    badgeTop: "Ep-174", 
     hasStar: true, 
     completed: false,
     category: "Anichin",
@@ -36,7 +36,7 @@ const anichinData = [
     title: "Renegade Immortal" 
   },
   { 
-    badgeTop: "Ep-185", 
+    badgeTop: "Ep-186", 
     hasStar: true, 
     completed: false,
     category: "Anichin",
@@ -86,4 +86,3 @@ const anichinData = [
     title: "Throne of Seal" 
   }
 ];
-
